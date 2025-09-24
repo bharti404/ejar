@@ -136,6 +136,7 @@ const UserList = () => {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
+  console.log(users);
 
   useEffect(() => {
     const fetchUsers = async () => {
@@ -147,7 +148,7 @@ const UserList = () => {
       }
 
       try {
-        const response = await fetch('https://starx-backend.onrender.com/api/user/getall', {
+        const response = await fetch('https://ejjar-motors.onrender.com/api/user/getall', {
           method: 'GET',
           headers: {
             'Content-Type': 'application/json',
@@ -158,11 +159,11 @@ const UserList = () => {
           }
         });
 
-        if (response.status === 401) {
-          Cookies.remove('token');
-          navigate('/auth/signin-1', { replace: true });
-          return;
-        }
+        // if (response.status === 401) {
+        //   Cookies.remove('token');
+        //   navigate('/auth/signin-1', { replace: true });
+        //   return;
+        // }
 
         const data = await response.json();
 

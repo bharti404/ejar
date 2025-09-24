@@ -6,21 +6,21 @@ const menuItems = {
       type: 'group',
       icon: 'icon-navigation',
       children: [
-        {
-          id: 'dashboard',
-          title: 'Dashboard',
-          type: 'item',
-          icon: 'feather icon-home',
-          url: '/app/dashboard/analytics'
-        },
+        // {
+        //   id: 'dashboard',
+        //   title: 'Dashboard',
+        //   type: 'item',
+        //   icon: 'feather icon-home',
+        //   url: '/app/dashboard/analytics'
+        // },
 
-        {
-          id: 'product',
-          title: 'Product List',
-          type: 'item',
-          icon: "feather icon-list",
-          url: '/app/product/analytics'
-        },
+        // {
+        //   id: 'product',
+        //   title: 'Product List',
+        //   type: 'item',
+        //   icon: "feather icon-list",
+        //   url: '/app/product/analytics'
+        // },
         {
           id: 'user',
           title: 'User List',
@@ -30,28 +30,44 @@ const menuItems = {
         },
 
         {
-          id: 'seller',
-          title: 'Seller List',
+          id: 'addCar',
+          title: 'Add Car',
           type: 'item',
-          icon: 'feather icon-briefcase',
-          url: '/app/seller/analytics'
+          icon: 'feather icon-plus',
+          url: '/app/addcar/analytics'
         },
+
         {
-          id: 'transation',
-          title: 'Transation Data',
-          type: 'item',
-          icon: 'feather icon-credit-card',
-          url: '/app/transation/analytics'
-        },
-        {
-          id: 'qr',
-          title: 'QR-CODE Data',
+          id: 'allcar',
+          title: 'All Car',
           type: 'item',
           icon: 'feather icon-grid',
-          url: '/app/qrcode/analytics'
+          url: '/app/allcar/analytics'
         }
+
+        // {
+        //   id: 'seller',
+        //   title: 'Seller List',
+        //   type: 'item',
+        //   icon: 'feather icon-briefcase',
+        //   url: '/app/seller/analytics'
+        // },
+        // {
+        //   id: 'transation',
+        //   title: 'Transation Data',
+        //   type: 'item',
+        //   icon: 'feather icon-credit-card',
+        //   url: '/app/transation/analytics'
+        // },
+        // {
+        //   id: 'qr',
+        //   title: 'QR-CODE Data',
+        //   type: 'item',
+        //   icon: 'feather icon-grid',
+        //   url: '/app/qrcode/analytics'
+        // }
       ]
-    },
+    }
     // {
     //   id: 'utilities',
     //   title: 'Utilities',

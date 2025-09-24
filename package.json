@@ -1,6 +1,6 @@
 {
-  "name": "starx-admin",
-  "version": "5.0.0",
+  "name": "ejar-admin",
+  "version": "1.0.0",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
@@ -36,7 +36,10 @@
     "extends": [
       "react-app",
       "react-app/jest"
-    ]
+    ],
+     "rules": {
+    "react-hooks/exhaustive-deps": "off"
+  }
   },
   "browserslist": {
     "production": [

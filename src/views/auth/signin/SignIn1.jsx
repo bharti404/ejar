@@ -88,7 +88,7 @@ const SignIn1 = () => {
 
     try {
       // Example API call (replace with your API endpoint)
-      const response = await fetch('https://starx-backend.onrender.com/api/admin/login', {
+      const response = await fetch('https://ejjar-motors.onrender.com/api/admin/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -102,7 +102,7 @@ const SignIn1 = () => {
         // Save token in cookies
         Cookies.set('token', data.token, { expires: 7 }); // expires in 7 days
 
-        navigate('/app/dashboard/analytics', { replace: true });
+        navigate('/app/user/analytics', { replace: true });
       } else {
         setError(data.message || 'Invalid credentials');
       }
